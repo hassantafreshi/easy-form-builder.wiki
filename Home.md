@@ -6,6 +6,10 @@
 
 This documentation is the main source of documentation for user of Easy Form Builder Plugin . If this is your first time hearing about Easy Form Builder, we recommend starting with the [Easy Form Builder](http://whitestudio.team/) website.
 
+**Documentation**
+
+The most recent documentation can be found at [https://github.com/hassantafreshi/easy-form-builder/wiki/Documentation](https://github.com/hassantafreshi/easy-form-builder/wiki/Documentation)
+
 
 
 **Version Numbers**
@@ -13,22 +17,6 @@ This documentation is the main source of documentation for user of Easy Form Bui
 *  Easy Form Builder 1.30.0 – 1.33.X is deprecated and will no longer be supported.
 * [Easy Form Builder 2.0.0](https://github.com/hassantafreshi/easy-form-builder/tree/v2) is maintained but no longer extended. (stable)
 * [Easy Form Builder 2.0.0](https://github.com/hassantafreshi/easy-form-builder/tree/v2) is under active development. (recommended)
-
-**Languages**
-
-<table width="100%">
-    <caption>Easy Form Builder available in these languages and <a href="https://translate.wordpress.org/projects/wp-plugins/easy-form-builder/">you can translate  in your own language.</a> </caption>
-    <tbody>
-              <tr>
-            <td><a href="https://wordpress.org/plugins/easy-form-builder/">English</a></td>
-            <td><a href="https://da.wordpress.org/plugins/easy-form-builder/">Danish</a></td>
-            <td><a href="#"> हिन्दी <small>(Coming soon)</smal></a></td>
-            <td><a href="https://fa.wordpress.org/plugins/easy-form-builder/">فارسی</a></td>
-            <td>
-        </tr>
-    </tbody>
-</table>
-
 
 **Features of Easy Form Builder version 2.0**
 
@@ -66,3 +54,22 @@ This documentation is the main source of documentation for user of Easy Form Bui
 * Button group
 * Download Survey dataset CSV
 * Advanced Forms
+
+
+
+**Languages**
+
+<table width="100%">
+    <caption>Easy Form Builder available in these languages and <a href="https://translate.wordpress.org/projects/wp-plugins/easy-form-builder/">you can translate  in your own language.</a> </caption>
+    <tbody>
+              <tr>
+            <td><a href="https://wordpress.org/plugins/easy-form-builder/">English</a></td>
+            <td><a href="https://da.wordpress.org/plugins/easy-form-builder/">Danish</a></td>
+            <td><a href="#"> हिन्दी <small>(Coming soon)</smal></a></td>
+            <td><a href="https://fa.wordpress.org/plugins/easy-form-builder/">فارسی</a></td>
+            <td>
+        </tr>
+    </tbody>
+</table>
+
+
