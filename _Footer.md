@@ -1,0 +1,1 @@
+By [WhiteStudio.team](http://whitestudio.team/) | [Easy Form Builder](https://wordpress.org/plugins/easy-form-builder/) is available on Wordpress.org
