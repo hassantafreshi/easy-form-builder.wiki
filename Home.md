@@ -60,7 +60,7 @@ The most recent documentation can be found at [https://github.com/hassantafreshi
 **Languages**
 
 <table width="100%">
-    <caption>Easy Form Builder available in these languages and <a href="https://translate.wordpress.org/projects/wp-plugins/easy-form-builder/">you can translate the plugin in your own language.</a> </caption>
+    <caption>Easy Form Builder available in these languages and <a href="https://translate.wordpress.org/projects/wp-plugins/easy-form-builder/">you can translate the plugin in your mother tongue language.</a> </caption>
     <tbody>
               <tr>
             <td><a href="https://wordpress.org/plugins/easy-form-builder/">English</a></td>
