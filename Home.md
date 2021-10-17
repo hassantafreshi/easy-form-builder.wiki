@@ -65,7 +65,7 @@ The most recent documentation can be found at [https://github.com/hassantafreshi
               <tr>
             <td><a href="https://wordpress.org/plugins/easy-form-builder/">English</a></td>
             <td><a href="https://da.wordpress.org/plugins/easy-form-builder/">Danish</a></td>
-            <td><a href="#"> हिन्दी ></a></td>
+            <td><a href="https://hi.wordpress.org/plugins/easy-form-builder/"> हिन्दी ></a></td>
             <td><a href="https://fa.wordpress.org/plugins/easy-form-builder/">فارسی</a></td>
             <td>
         </tr>
