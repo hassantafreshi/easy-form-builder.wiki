@@ -25,7 +25,7 @@ The most recent documentation can be found at [https://github.com/hassantafreshi
 * Multi Step Form
 * Email Notification
 * Form Notification
-* confirmation Code
+* Confirmation Code
 * Priority Support
 * SPAM Protection
 * Responsive forms
