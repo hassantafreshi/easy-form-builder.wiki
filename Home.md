@@ -26,6 +26,7 @@ The most recent documentation can be found at [https://github.com/hassantafreshi
 * Email Notification
 * Form Notification
 * Confirmation Code
+* Private Forms
 * Priority Support
 * SPAM Protection
 * Responsive forms
