@@ -1,6 +1,4 @@
-#  How to create form in Easy Form Builder
-
-### How to Create Your First Form with Easy Form Builder?
+# How to Create Your First Form with Easy Form Builder?
 
 
 Easy Form Builder is a powerful and beneficial form creator with this plugin you can easily create professional forms. You also don’t need coding skills, you just need to drag and drop your needs and easily create your multistep form.
