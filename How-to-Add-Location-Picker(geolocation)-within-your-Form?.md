@@ -39,7 +39,7 @@ Add Location Picker(geolocation)  to your form. By clicking on setting, you can 
 ![map form builder WordPress plugin](https://whitestudio.team/img/document/20.png)
 <br><br>
 
-### Viewing Entry Location Data
+## Viewing Entry Location Data
 
 Finally, you can find out exact location of your client by google map
 
