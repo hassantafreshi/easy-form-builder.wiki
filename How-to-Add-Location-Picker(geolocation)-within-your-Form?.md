@@ -3,7 +3,7 @@ Easy Form Builder is a powerful and beneficial form creator with this plugin you
 In this essay we will learn How to Add Location Picker(geolocation) within your Form in Easy Form Builder. In the following steps you can easily publish your form on your site.
 
 
-**Creating A New Form for location Picker(map) **
+**Creating A New Form for location Picker(map)**
 
 **Adding Location Picker(geolocation)**
 
