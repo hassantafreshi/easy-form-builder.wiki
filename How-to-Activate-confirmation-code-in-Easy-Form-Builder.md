@@ -29,7 +29,7 @@ So, in this step you can see the form and you can save it or edit your form.
 
 ## Activate confirmation code
 
-Whenever you need to activate confirmation code, in the easiest and simplest way just click on Form Settings. In the edit option window only click on the activation confirmation code.
+Whenever you need to activate confirmation code, in the easiest and simplest way just click on Form Settings. In the edit option window only click on the activate confirmation code.
 
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/64.png)
 <br><br>
