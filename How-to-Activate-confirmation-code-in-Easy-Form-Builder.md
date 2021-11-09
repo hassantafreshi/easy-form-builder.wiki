@@ -36,10 +36,6 @@ Whenever you need to activate confirmation code, in the easiest and simplest way
 
 In the edit option window only click on the activation confirmation code.
 
-![confirmation code form WordPress plugin](https://whitestudio.team/img/document/65.png)
-<br><br>
-
-
 After activating the confirmation code you should save your form.
 
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/66.png)
