@@ -122,7 +122,7 @@ Once you’ve opened the page editor, you can add a new block by clicking the **
 
 When you click on save button, your form being ready to publish On this step copy the shortCode of the form is ready to use. click on Copy ShortCode button and shortCode is copied to clipboard. 
 
-![create form WordPress plugin](https://whitestudio.team/img/document/11.png)
+![create form WordPress plugin](https://whitestudio.team/img/document/12.png)
 <br> <br>
 
 ## Empty Step alert
