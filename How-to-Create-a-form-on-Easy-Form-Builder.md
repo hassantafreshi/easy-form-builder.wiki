@@ -60,20 +60,19 @@ Field edit enables you to configure the details and settings of each field, such
 <br> <br>
 
 To view the form you have created, click on it in the PC preview in the header panel.
-
+![create form WordPress plugin](https://whitestudio.team/img/document/6.png)
+<br> <br>
 
 ## Editing Form Settings
 Field options enable you to configure the details and settings of each field, such as its label and description. Also on advanced settings you can change Label size, Label Color, Description Color, Field Color, Border Color, Placeholder Label, Position label, Align description, Align CSS Classes. For accessing this setting click on setting like the below image.
 
 ![create form WordPress plugin](https://whitestudio.team/img/document/5.png)
 <br> <br>
-Also on advanced setting you can change Label size, Label Color, Description Color, Field Color, Border Color, Placeholder Label, Position label, Align description, Align CSS Classes. For accessing this setting click on setting like the below image.
+To view the form you have created, click on it in the PC preview in the header panel.
 
 ![create form WordPress plugin](https://whitestudio.team/img/document/6.png)
 <br> <br>
-
 To add a field to your form, you can either click on it in the left-hand panel or drag and drop it directly into the form. For example, I added TEL to the Contact Form.
-
 ![create form WordPress plugin](https://whitestudio.team/img/document/7.png)
 <br> <br>
 
@@ -86,8 +85,7 @@ To access your form’s settings, click on the **Form Settings** tab on the  hea
 
 In this step, we’ll introduce setting options of forms:
 
-![create form WordPress plugin](https://whitestudio.team/img/document/9.png)
-<br> <br>
+
 
 1.**Active Confirmation Code** : Showing the confirmation code in filled out contact forms or other type of a form.
 
@@ -100,6 +98,9 @@ In this step, we’ll introduce setting options of forms:
 5.**Private form** : Manage form permissions and add access control rules including members of site only having access to forms.
 
 6.**Admin Email to receive email notification** : Quickly respond to incoming inquiries with our instant forms notification system
+
+![create form WordPress plugin](https://whitestudio.team/img/document/9.png)
+<br> <br>
 
 In last, when you want to create your Form you have to save it like image below
 
@@ -120,14 +121,26 @@ There is a ways to add your forms to your site. For this tutorial, we’ll focus
 
 Once you’ve opened the page editor, you can add a new block by clicking the **plus (+)** icon in the upper left corner.
 
-When you click on save button, your form being ready to publish On this step copy the shortCode of the form is ready to use. click on Copy ShortCode button and shortCode is copied to clipboard. 
+Publishing your Form
+
+When you click on the save button, your form is ready to publish, changes are live on the end of your site, click “publish”. 
+
 
 ![create form WordPress plugin](https://whitestudio.team/img/document/12.png)
 <br> <br>
 
+By clicking on view post you can find out your form
+
+![create form WordPress plugin](https://whitestudio.team/img/document/13.png)
+<br> <br>
+
+After clicking on the view post button, you may observe your form. Here’s a sample of creating forms on Easy Form builder.
+![create form WordPress plugin](https://whitestudio.team/img/document/14.png)
+<br> <br>
+
 ## Empty Step alert
 For create more than 1 step form, you must first fill the step one with Fields like Email, Text, Check Box and ... 
-then insert a step to the form and adrag other options to your second step.
+then insert a step to the form and drag other options to your second step.
 
 ![create form WordPress plugin](https://whitestudio.team/img/document/15.png)
 <br> <br>
@@ -145,16 +158,5 @@ the point is that you can not save the form by two or more steps but if your fir
 You will receive an error and you must proceed in a true way and must not steps remain empty.
 
 That’s it! You now know how to create forms.
-
-
- ## Publishing your Form
-
-Once you are done and ready to put your form changes live on the end of your site, click “publish”. 
-By clicking on view post you can find out your form
-
-
-![create form WordPress plugin](https://whitestudio.team/img/document/12.png)
-<br> <br>
-
 
 What more do you expect? Harry up, start with [Easy Form Builder](https://wordpress.org/plugins/easy-form-builder/) right now!
