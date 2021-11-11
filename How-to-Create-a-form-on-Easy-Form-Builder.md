@@ -63,11 +63,6 @@ To view the form you have created, click on it in the PC preview in the header p
 ![create form WordPress plugin](https://whitestudio.team/img/document/6.png)
 <br> <br>
 
-## Editing Form Settings
-Field options enable you to configure the details and settings of each field, such as its label and description. Also on advanced settings you can change Label size, Label Color, Description Color, Field Color, Border Color, Placeholder Label, Position label, Align description, Align CSS Classes. For accessing this setting click on setting like the below image.
-
-![create form WordPress plugin](https://whitestudio.team/img/document/5.png)
-<br> <br>
 To view the form you have created, click on it in the PC preview in the header panel.
 
 ![create form WordPress plugin](https://whitestudio.team/img/document/6.png)
