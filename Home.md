@@ -21,11 +21,43 @@ The most recent documentation can be found here:
 [How to Set Up Form Notification Emails in Easy Form Builder](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Set-Up-Form-Notification-Emails-in-Easy-Form-Builder)
 
 **Tutorial videos**
-[]("https://www.youtube.com/)
-[]("https://www.youtube.com/)
-[]("https://www.youtube.com/)
-[]("https://www.youtube.com/)
-[]("https://www.youtube.com/)
+
+[How to configure Easy Form Builder](https://www.youtube.com/dkrAcBGJjLQ)
+
+[How to create and add a form with Easy Form Builder](https://www.youtube.com/JSI-lFRA_9I)
+
+[How to get Google reCAPTCHA and implement it into Plugin](https://www.youtube.com/AZ9LPPTPuh0)
+
+[How to activate a Confirmation Code in Easy Form Builder](https://www.youtube.com/WQC-jzK6ntc)
+
+[How change a form name](https://www.youtube.com/HUZFj0Jh9Hg)
+
+[How change steps name and icons of forms](https://www.youtube.com/s2B6fU11cVg)
+
+[How create a private form](https://www.youtube.com/62mSBGStFzA)
+
+[How Do not show progress bar on a form](https://www.youtube.com/_M7o5FKKf1s)
+
+[How Do not show steps name on a form](https://www.youtube.com/BDkzI0k6Z0w)
+
+[How Active Confirmation Code](https://www.youtube.com/q0OTaj0iiGs)
+
+[How Edit a field of a form](https://www.youtube.com/2GGoUfJW2i4)
+
+[How edit submit button of forms](https://www.youtube.com/gcY5j9-rCa4)
+
+[How to find a response through a Confirmation Code](https://www.youtube.com/X9cW2j-JkS4)
+
+[How to add The Confirmation Code Finder to a post](https://www.youtube.com/GK99Jcb3_ZY)
+
+[How create and save a sample form](https://www.youtube.com/XjBPQExEvPE)
+
+[How Active reCaptcha on Forms](https://www.youtube.com/8TdCO9hZqx8)
+
+[How to work with panel](https://www.youtube.com/SJh5h89P8UU)
+
+[How to Get Notification Email When People Submit your Forms](https://www.youtube.com/Zz3NV6mA-us)
+
 
 
 
@@ -85,6 +117,7 @@ The most recent documentation can be found here:
             <td><a href="https://da.wordpress.org/plugins/easy-form-builder/">Danish</a></td>
             <td><a href="https://hi.wordpress.org/plugins/easy-form-builder/"> हिन्दी ></a></td>
             <td><a href="https://fa.wordpress.org/plugins/easy-form-builder/">فارسی</a></td>
+            <td><a href="https://ar.wordpress.org/plugins/easy-form-builder/">العربی</a></td>
             <td>
         </tr>
     </tbody>
