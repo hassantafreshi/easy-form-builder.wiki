@@ -2,7 +2,7 @@
 
 ![Easy Form Builder v2](https://i.pinimg.com/564x/85/28/4c/85284ce6fa218edca6252ef78944ecb4.jpg)
 
-****Welcome to Easy Form Builder - the Drag and Drop Form Builder for WordPress.****
+****Welcome to Free Easy Form Builder - the Drag and Drop and multi-step Form Builder for WordPress.****
 
 This documentation is the main source of documentation for user of Easy Form Builder Plugin . If this is your first time hearing about Easy Form Builder, we recommend starting with the [Easy Form Builder](http://whitestudio.team/) website.
 
