@@ -63,10 +63,6 @@ To view the form you have created, click on it in the PC preview in the header p
 ![create form WordPress plugin](https://whitestudio.team/img/document/6.png)
 <br> <br>
 
-To view the form you have created, click on it in the PC preview in the header panel.
-
-![create form WordPress plugin](https://whitestudio.team/img/document/6.png)
-<br> <br>
 To add a field to your form, you can either click on it in the left-hand panel or drag and drop it directly into the form. For example, I added TEL to the Contact Form.
 ![create form WordPress plugin](https://whitestudio.team/img/document/7.png)
 <br> <br>
