@@ -8,7 +8,24 @@ This documentation is the main source of documentation for user of Easy Form Bui
 
 **Documentation**
 
-The most recent documentation can be found at [https://github.com/hassantafreshi/easy-form-builder/wiki/Documentation](https://github.com/hassantafreshi/easy-form-builder/wiki/Documentation)
+The most recent documentation can be found here:
+
+[How to Create Your First Form with Easy Form Builder?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Create-a-form-on-Easy-Form-Builder)
+
+[How to Activate confirmation code in Easy Form Builder](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Activate-Pro-version-easy-form-builder-plugin)
+
+[How to Add Location Picker(geolocation) within your Form?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Add-Location-Picker(geolocation)-within-your-Form%3F)
+
+[How to Install and Use the Location Picker (geolocation) with Easy Form Builder](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Install-and-Use-the-Location-Picker-(geolocation)-with-Easy-Form-Builder)
+
+[How to Set Up Form Notification Emails in Easy Form Builder](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Set-Up-Form-Notification-Emails-in-Easy-Form-Builder)
+
+**Tutorial videos**
+[]("https://www.youtube.com/)
+[]("https://www.youtube.com/)
+[]("https://www.youtube.com/)
+[]("https://www.youtube.com/)
+[]("https://www.youtube.com/)
 
 
 
@@ -16,7 +33,7 @@ The most recent documentation can be found at [https://github.com/hassantafreshi
 
 *  Easy Form Builder 1.30.0 – 1.33.X is deprecated and will no longer be supported.
 * [Easy Form Builder 1.34.0 – 1.34.5](https://github.com/hassantafreshi/easy-form-builder/tree/Dev) is maintained but no longer extended. (stable)
-* [Easy Form Builder 2.0.0](https://github.com/hassantafreshi/easy-form-builder/tree/v2) is under active development. (recommended)
+* [Easy Form Builder 2.0.X](https://github.com/hassantafreshi/easy-form-builder/tree/v2) is under active development. (recommended)
 
 **Features of Easy Form Builder version 2.0**
 
