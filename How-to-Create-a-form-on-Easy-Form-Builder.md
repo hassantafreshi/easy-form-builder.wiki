@@ -121,7 +121,7 @@ There is a ways to add your forms to your site. For this tutorial, we’ll focus
 
 Once you’ve opened the page editor, you can add a new block by clicking the **plus (+)** icon in the upper left corner.
 
-Publishing your Form
+Publishing your Form by **paste short-code** in content of post or page .
 
 When you click on the save button, your form is ready to publish, changes are live on the end of your site, click “publish”. 
 
