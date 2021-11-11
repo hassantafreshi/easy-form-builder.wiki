@@ -65,7 +65,7 @@ The most recent documentation can be found here:
 
 *  Easy Form Builder 1.30.0 – 1.33.X is deprecated and will no longer be supported.
 * [Easy Form Builder 1.34.0 – 1.34.5](https://github.com/hassantafreshi/easy-form-builder/tree/Dev) is maintained but no longer extended. (stable)
-* [Easy Form Builder 2.0.X](https://github.com/hassantafreshi/easy-form-builder/tree/v2) is under active development. (recommended)
+* [Easy Form Builder 2.0.X](https://wordpress.org/plugins/easy-form-builder/) is under active development. (recommended)
 
 **Features of Easy Form Builder version 2.0**
 
