@@ -22,41 +22,41 @@ The most recent documentation can be found here:
 
 **Tutorial videos**
 
-[How to configure Easy Form Builder](https://www.youtube.com/dkrAcBGJjLQ)
+[How to configure Easy Form Builder](https://www.youtube.com/watch?v=dkrAcBGJjLQ)
 
-[How to create and add a form with Easy Form Builder](https://www.youtube.com/JSI-lFRA_9I)
+[How to create and add a form with Easy Form Builder](https://www.youtube.com/watch?v=JSI-lFRA_9I)
 
-[How to get Google reCAPTCHA and implement it into Plugin](https://www.youtube.com/AZ9LPPTPuh0)
+[How to get Google reCAPTCHA and implement it into Plugin](https://www.youtube.com/watch?v=AZ9LPPTPuh0)
 
-[How to activate a Confirmation Code in Easy Form Builder](https://www.youtube.com/WQC-jzK6ntc)
+[How to activate a Confirmation Code in Easy Form Builder](https://www.youtube.com/watch?v=WQC-jzK6ntc)
 
-[How change a form name](https://www.youtube.com/HUZFj0Jh9Hg)
+[How change a form name](https://www.youtube.com/watch?v=HUZFj0Jh9Hg)
 
-[How change steps name and icons of forms](https://www.youtube.com/s2B6fU11cVg)
+[How change steps name and icons of forms](https://www.youtube.com/watch?v=s2B6fU11cVg)
 
-[How create a private form](https://www.youtube.com/62mSBGStFzA)
+[How create a private form](https://www.youtube.com/watch?v=62mSBGStFzA)
 
-[How Do not show progress bar on a form](https://www.youtube.com/_M7o5FKKf1s)
+[How Do not show progress bar on a form](https://www.youtube.com/watch?v=_M7o5FKKf1s)
 
-[How Do not show steps name on a form](https://www.youtube.com/BDkzI0k6Z0w)
+[How Do not show steps name on a form](https://www.youtube.com/watch?v=BDkzI0k6Z0w)
 
-[How Active Confirmation Code](https://www.youtube.com/q0OTaj0iiGs)
+[How Active Confirmation Code](https://www.youtube.com/watch?v=q0OTaj0iiGs)
 
-[How Edit a field of a form](https://www.youtube.com/2GGoUfJW2i4)
+[How Edit a field of a form](https://www.youtube.com/watch?v=2GGoUfJW2i4)
 
-[How edit submit button of forms](https://www.youtube.com/gcY5j9-rCa4)
+[How edit submit button of forms](https://www.youtube.com/watch?v=gcY5j9-rCa4)
 
-[How to find a response through a Confirmation Code](https://www.youtube.com/X9cW2j-JkS4)
+[How to find a response through a Confirmation Code](https://www.youtube.com/watch?v=X9cW2j-JkS4)
 
-[How to add The Confirmation Code Finder to a post](https://www.youtube.com/GK99Jcb3_ZY)
+[How to add The Confirmation Code Finder to a post](https://www.youtube.com/watch?v=GK99Jcb3_ZY)
 
-[How create and save a sample form](https://www.youtube.com/XjBPQExEvPE)
+[How create and save a sample form](https://www.youtube.com/watch?v=XjBPQExEvPE)
 
-[How Active reCaptcha on Forms](https://www.youtube.com/8TdCO9hZqx8)
+[How Active reCaptcha on Forms](https://www.youtube.com/watch?v=8TdCO9hZqx8)
 
-[How to work with panel](https://www.youtube.com/SJh5h89P8UU)
+[How to work with panel](https://www.youtube.com/watch?v=SJh5h89P8UU)
 
-[How to Get Notification Email When People Submit your Forms](https://www.youtube.com/Zz3NV6mA-us)
+[How to Get Notification Email When People Submit your Forms](https://www.youtube.com/watch?v=Zz3NV6mA-us)
 
 
 
