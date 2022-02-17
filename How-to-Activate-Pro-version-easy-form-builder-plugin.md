@@ -129,6 +129,8 @@ First of all, be sure to install the easy form builder plugin on your site.
 ![Easy form builder WordPress WordPress plugin](https://whitestudio.team/img/document/59.jpg)
 <br><br>
 
+11-Save!
+
 ## FAQ of Activate Pro version
 
 ### How many sites can I use my Easy Form Builder license on?
