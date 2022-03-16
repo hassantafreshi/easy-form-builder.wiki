@@ -1,4 +1,4 @@
-#How to Customize the Styles on the Email Template
+# How to Customize the Styles on the Email Template #
 
 Do You like to create Email template for your email notification ? Easy form Builder has default email template for email notification and as well as you can create email template or customize email easily for free. In this tutorial , we show you how to set up an email template on Easy form builder.
 
