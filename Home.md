@@ -69,7 +69,7 @@ The most recent documentation can be found here:
 * [Easy Form Builder 1.34.0 – 1.34.5](https://github.com/hassantafreshi/easy-form-builder/tree/Dev) is maintained but no longer extended. (stable)
 * [Easy Form Builder 2.0.X](https://wordpress.org/plugins/easy-form-builder/) is under active development. (recommended)
 
-**Features of Easy Form Builder version 2.0**
+**Features of Easy Form Builder version 2.3**
 
 * Unlimited Forms
 * Entry Management
@@ -106,6 +106,8 @@ The most recent documentation can be found here:
 * Button group
 * Download Survey dataset CSV
 * Advanced Forms
+* Localization 
+* Email template 
 
 
 
