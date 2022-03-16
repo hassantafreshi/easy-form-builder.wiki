@@ -20,6 +20,8 @@ The most recent documentation can be found here:
 
 [How to Set Up Form Notification Emails in Easy Form Builder](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Set-Up-Form-Notification-Emails-in-Easy-Form-Builder)
 
+
+
 **Tutorial videos**
 
 [How to configure Easy Form Builder](https://www.youtube.com/watch?v=dkrAcBGJjLQ)
@@ -58,7 +60,7 @@ The most recent documentation can be found here:
 
 [How to Get Notification Email When People Submit your Forms](https://www.youtube.com/watch?v=Zz3NV6mA-us)
 
-
+[How to Customize the Email Template in Easy Form Builder](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Customize-the-Email-Template-in-Easy-Form-Builder)
 
 
 **Version Numbers**
