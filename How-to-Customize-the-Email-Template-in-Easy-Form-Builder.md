@@ -9,7 +9,7 @@ In this document, we’ll Learn email template in Easy Form Builder.
 **Create an Email template**
 
 
-## use Ready Templates as Email template 
+## Use Ready Templates as Email template 
 By default Easy form builder set a default email template and also available 2 free email templates.
 
 ![Default Email Template form WordPress plugin](https://whitestudio.team/img/document/efb-setting-email-templates-1them.png)
