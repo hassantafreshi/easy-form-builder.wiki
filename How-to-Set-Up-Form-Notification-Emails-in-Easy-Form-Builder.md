@@ -36,6 +36,8 @@ In Email Setting which is located in the header, You should simply fill in your 
 
 You will receive an email From Easy Form Builder plugin, which shows your host has the ability to send email. In case of not receiving email, your server/host does not support sending email.
 
+**Then Click on Save button**
+
 ## Sending an Email Notification to admin of forms when form filled out
 
 For setting up this feature you have to enable it in the form setting in the create form section. 
