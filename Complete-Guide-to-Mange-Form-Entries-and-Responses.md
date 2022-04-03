@@ -95,7 +95,9 @@ Go to Easy Form Builder > Panel > Setting > Email Setting > Enter your email add
 
 Then if your host if able to send email you will a email from your wordpress 
 
-Notice:Do not forget to check your spam box when you do not find email on your Inbox
+**Notice:** Do not forget to check your spam box when you do not find email on your Inbox.
+
+Do you need more information ? Read this Document -> [How to Set Up Form Notification Emails in Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Set-Up-Form-Notification-Emails-in-Easy-Form-Builder)
 
 
 
