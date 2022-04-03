@@ -28,7 +28,7 @@ You can find out a new entry of a form , list of forms and entry list forms  on 
 * ### Find list of forms builded 
 Admin can access entries in the WordPress admin area. go to Easy Form Builder >> Panel . you’ll see a list of all the forms on your site, also their entry status of forms and other information.
 
-![list of forms builder on easy form builder WP plugin](https://whitestudio.team/img/document/list-forms-builded-easy-form-builder.jpg)
+![list of forms builder on easy form builder WP plugin](https://whitestudio.team/img/document/new-messages-easy-form-builder.gif)
 <br><br>
 
 * ### Find All form entries of the form 
