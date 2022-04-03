@@ -1,4 +1,4 @@
-# Complete Guide to Form Entries and Responses
+# Complete Guide to Mange Form Entries and Responses
 
 
 With Easy Form Builder you can easily handle user-submitted information like entry and response of filed forms .
