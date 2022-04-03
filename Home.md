@@ -22,7 +22,7 @@ The most recent documentation can be found here:
 
 [How to Customize the Email Template in Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Customize-the-Email-Template-in-Easy-Form-Builder)
 
-[Complete Guide of Form Entries and mange forms](https://github.com/hassantafreshi/easy-form-builder/wiki/Complete-Guide-to-Form-Entries-and-Responses)
+[Complete Guide of Form Entries and Mange Forms](https://github.com/hassantafreshi/easy-form-builder/wiki/Complete-Guide-to-Form-Entries-and-Responses)
 
 **Tutorial videos**
 
