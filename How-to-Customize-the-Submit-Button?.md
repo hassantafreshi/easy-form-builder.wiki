@@ -45,7 +45,7 @@ In this step You can also search for your desired icon.
 
 For example, I searched arrow and choose bi-arrow-90deg-right which is appropriate with my sites design.
 
-![confirmation code form WordPress plugin](https://whitestudio.team/img/document/Icon-choosed-example.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/icon-choosed-example.png)
 <br><br>
 
  
