@@ -38,8 +38,6 @@ Publishing your Form by pasting code finder in content of post or page.
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/publish-Confirmation-Code-Finder.png)
 <br><br>
 
-![confirmation code form WordPress plugin](https://whitestudio.team/img/document/finder-publish-Confirmation Code Finder.png)
-<br><br>
 
 When you click on the save button, your form is ready to publish, changes are live on the end of your site, click “publish”.
 
