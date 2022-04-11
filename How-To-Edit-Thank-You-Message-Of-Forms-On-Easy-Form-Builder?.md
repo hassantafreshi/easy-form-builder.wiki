@@ -1,12 +1,9 @@
 ## How To Edit Thank You Message Of Forms On Easy Form Builder?
 
-## Why Create a Thank You Message
-
 If you’re using the Easy Form Builder plugin for your forms, you can show them a thank you message after they fill out a form.
 Showing a Thank You message is the best way to confirm to your visitors that the form.
 
 So now that you see why you should use a thank you message on your forms, let’s check out how to create one.
-
 
 show People a Thank You Message After Filling Form With Easy Form Builder and how to edit thank you message? 
 
