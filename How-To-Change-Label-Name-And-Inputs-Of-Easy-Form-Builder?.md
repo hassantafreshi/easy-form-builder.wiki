@@ -43,7 +43,7 @@ You can change Description text easily and just erase and re-insert new text and
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/description-label-how-to-change-label-inpus.png)
  <br><br>
 
-3.Required
+3. Required
 
 When you select this option, it's required for your user to fill this input.
 
@@ -112,7 +112,7 @@ You may Align your label for three options to the Left or Center or Right.
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/label-align-how-to-change-label-inpus.png)
  <br><br>
 
-12.description Align
+12. description Align
 
 You may Align your description for three options to the Left or Center or Right.
  
