@@ -78,7 +78,7 @@ You can change your Label color simply by clicking on the colored field and choo
 You can change your Description color simply by clicking on the colored field and choosing your desired color.
  
 
-![confirmation code form WordPress plugin](https://whitestudio.team/img/document/label-color-how-to-change-label-inpus.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/description-color-how-to-change-label-inpus.png)
 <br><br>
 
 8. Changing the Field Color
