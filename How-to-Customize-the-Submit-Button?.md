@@ -102,7 +102,7 @@ In this essay I chose a large for height of icon button.
 In last, when you want to create your Form you have to save it like in the image below.
  
 
-![confirmation code form WordPress plugin](https://whitestudio.team/img/document/Save-form-customize-the-submit-button.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/save-form-customize-the-submit-button.png)
 <br><br>
 
 
@@ -132,7 +132,7 @@ When you click on the save button, your form is ready to publish, changes are li
 By clicking on the view post you can find out your form.
  
 
-![confirmation code form WordPress plugin](https://whitestudio.team/img/document/View-post-customize-the-submit-button.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/view-post-customize-the-submit-button.png)
 <br><br>
 
 
