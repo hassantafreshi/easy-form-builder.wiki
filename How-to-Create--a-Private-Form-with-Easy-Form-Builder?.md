@@ -52,7 +52,7 @@ For activating a private form you have to just click on Private Form.
 <br><br>
 Then save your form. Now your Form is private and available only for those who logged in.
 
-![confirmation code form WordPress plugin](https://whitestudio.team/img/documentsave-form-private-form-en.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/save-form-private-form-en.png)
 <br><br>
 
 Copy Shortcode when you saved your form 
