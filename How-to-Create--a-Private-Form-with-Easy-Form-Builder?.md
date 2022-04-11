@@ -36,6 +36,7 @@ Once you’ve selected a form template, the form builder will take you to the Fi
 In this way of setting up your form you have to drag and drop from the left side of the page to your form for example Telephone number ,Signature, Location Picker, E-mail, Password.
 
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/edit-form-private-form-en.png)
+
 <br><br>
 ## Editing Form Settings
 
@@ -51,7 +52,8 @@ For activating a private form you have to just click on Private Form.
 <br><br>
 Then save your form. Now your Form is private and available only for those who logged in.
 
-save-form-private-form-en.png
+![confirmation code form WordPress plugin](https://whitestudio.team/img/documentsave-form-private-form-en.png)
+<br><br>
 
 Copy Shortcode when you saved your form 
 
