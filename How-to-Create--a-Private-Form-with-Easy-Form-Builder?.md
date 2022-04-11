@@ -23,11 +23,11 @@ To begin, you’ll need to be logged into the WordPress admin area. then in the 
 
 For creating a new form click on the create button in the sidebar to launch the Easy Form Builder.
 
-![confirmation code form WordPress plugin](create-form-private-form-en.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/create-form-private-form-en.png)
 <br><br>
 In this page of the form builder, you will need to choose your needed form.in this essay we will recognize how to create contact-us form. 
 
-![confirmation code form WordPress plugin](contact-us-form-private-form-en.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/contact-us-form-private-form-en.png)
 <br><br>
 ## Customizing Your Form
 
@@ -35,19 +35,19 @@ Once you’ve selected a form template, the form builder will take you to the Fi
 
 In this way of setting up your form you have to drag and drop from the left side of the page to your form for example Telephone number ,Signature, Location Picker, E-mail, Password.
 
-![confirmation code form WordPress plugin](edit-form-private-form-en.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/edit-form-private-form-en.png)
 <br><br>
 ## Editing Form Settings
 
 To access your form’s settings, click on the Form Settings tab on the  head bar of the form builder.
 
-![confirmation code form WordPress plugin](Form-setting-private-form-en.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/Form-setting-private-form-en.png)
 <br><br>
 ## Editing private form
 
 For activating a private form you have to just click on Private Form.
 
-![confirmation code form WordPress plugin](edit-private-form-en.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/edit-private-form-en.png)
 <br><br>
 Then save your form. Now your Form is private and available only for those who logged in.
 
@@ -55,7 +55,7 @@ save-form-private-form-en.png
 
 Copy Shortcode when you saved your form 
 
-![confirmation code form WordPress plugin](short code-private-from.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/short code-private-from.png)
 <br><br>
 ## Displaying Forms on Your Site
 
@@ -71,21 +71,21 @@ Once you’ve opened the page editor, you can add a new block by clicking the pl
 Publishing your Form
 When you click on the save button, your form is ready to publish, changes are live on the end of your site, click “publish”. 
 
-![confirmation code form WordPress plugin](publish-form-private-form-en.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/publish-form-private-form-en.png)
 <br><br>
 By clicking on view post you can find out your form
 
-![confirmation code form WordPress plugin](view-post-private-form-en.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/view-post-private-form-en.png)
 <br><br>
 
 After clicking on the view post button, you may observe your form. Here’s a sample of creating forms on Easy Form builder.
 
-![confirmation code form WordPress plugin](form-published-Private Form – en.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/form-published-Private Form–en.png)
 <br><br>
 
 If anyone has the form link but does not logged in to your site. Does not have access to your form. And will receive a message like below image
 
-![confirmation code form WordPress plugin](form-is-private-private-form-en.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/form-is-private-private-form-en.png)
 <br><br>
 
 What more do you expect? Harry up, start with Easy Form Builder right now!
