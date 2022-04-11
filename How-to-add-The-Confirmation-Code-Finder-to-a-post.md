@@ -4,9 +4,9 @@ Easy Form Builder is a powerful and beneficial form creator with this plugin you
 
 In this essay we will learn how to Confirmation Code Finder to a post in Easy Form Builder.
 
-## Copy Confirmation Code Finder
-## Publish Confirmation Code Finder
-## Frequently Asked Questions
+* Copy Confirmation Code Finder
+* Publish Confirmation Code Finder
+* Frequently Asked Questions
 
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/panel-Confirmation-Code-Finder-en.png)
 <br><br>
