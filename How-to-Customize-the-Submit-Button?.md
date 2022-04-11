@@ -40,7 +40,7 @@ You may want to change your icon. It is so simple and you have to only click the
 
 In this step You can also search for your desired icon. 
 
-![confirmation code form WordPress plugin](https://whitestudio.team/img/document/Icon-button-text.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/icon-button-text.png)
  <br><br>
 
 For example, I searched arrow and choose bi-arrow-90deg-right which is appropriate with my sites design.
