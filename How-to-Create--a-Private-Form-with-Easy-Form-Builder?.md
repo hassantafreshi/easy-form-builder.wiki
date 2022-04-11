@@ -55,7 +55,7 @@ save-form-private-form-en.png
 
 Copy Shortcode when you saved your form 
 
-![confirmation code form WordPress plugin](https://whitestudio.team/img/document/short code-private-from.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/short-code-private-from.png)
 <br><br>
 ## Displaying Forms on Your Site
 
@@ -73,6 +73,7 @@ When you click on the save button, your form is ready to publish, changes are li
 
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/publish-form-private-form-en.png)
 <br><br>
+
 By clicking on view post you can find out your form
 
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/view-post-private-form-en.png)
@@ -80,7 +81,7 @@ By clicking on view post you can find out your form
 
 After clicking on the view post button, you may observe your form. Here’s a sample of creating forms on Easy Form builder.
 
-![confirmation code form WordPress plugin](https://whitestudio.team/img/document/form-published-Private Form–en.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/form-published-Private-Form–en.png)
 <br><br>
 
 If anyone has the form link but does not logged in to your site. Does not have access to your form. And will receive a message like below image
