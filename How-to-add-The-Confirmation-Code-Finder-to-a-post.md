@@ -30,7 +30,7 @@ Copy the the code finder in this step.
 
 Once you’ve opened the page editor, you can add a new block by clicking the plus (+) icon in the upper left corner.
 
-![confirmation code form WordPress plugin](https://whitestudio.team/img/document/finder-publish-Confirmation Code Finder.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/finder-publish-Confirmation-Code-Finder.png)
 <br><br>
 
 Publishing your Form by pasting code finder in content of post or page.
