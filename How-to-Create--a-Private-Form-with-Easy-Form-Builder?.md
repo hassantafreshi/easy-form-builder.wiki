@@ -38,12 +38,14 @@ In this way of setting up your form you have to drag and drop from the left side
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/edit-form-private-form-en.png)
 
 <br><br>
+
 ## Editing Form Settings
 
 To access your form’s settings, click on the Form Settings tab on the  head bar of the form builder.
 
-![confirmation code form WordPress plugin](https://whitestudio.team/img/document/Form-setting-private-form-en.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/form-setting-private-form-en.png)
 <br><br>
+
 ## Editing private form
 
 For activating a private form you have to just click on Private Form.
