@@ -55,10 +55,11 @@ Then save your form. Now your Form is private and available only for those who l
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/save-form-private-form-en.png)
 <br><br>
 
-Copy Shortcode when you saved your form 
+Copy Short code when you saved your form 
 
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/short-code-private-from.png)
 <br><br>
+
 ## Displaying Forms on Your Site
 
 There are several different ways to add your forms to your site. For this tutorial, we’ll focus on how to display forms on your site within a page or a widget.
