@@ -45,6 +45,7 @@ When you click on the save button, your form is ready to publish, changes are li
 By clicking on view post you can find out your form.
 
 ## Frequently Asked Questions
+
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/search-Confirmation-Code-Finder.png)
 <br><br>
 
