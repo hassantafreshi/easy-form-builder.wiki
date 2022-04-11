@@ -40,7 +40,7 @@ Publishing your Form by pasting code finder in content of post or page.
 
 When you click on the save button, your form is ready to publish, changes are live on the end of your site, click “publish”.
 
-![confirmation code form WordPress plugin](https://whitestudio.team/img/document/view-post- Confirmation-Code-Finder.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/view-post-Confirmation-Code-Finder.png)
 <br><br>
 By clicking on view post you can find out your form.
 
