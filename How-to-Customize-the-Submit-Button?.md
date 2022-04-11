@@ -95,7 +95,7 @@ You can change the Height of your Button in this section. You have four option i
  
 In this essay I chose a large for height of icon button.
 
-![confirmation code form WordPress plugin](https://whitestudio.team/img/document/Large-button-height-how-to-costumize.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/large-button-height-how-to-costumize.png)
 <br><br>
 
  
