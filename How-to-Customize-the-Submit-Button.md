@@ -1,4 +1,4 @@
-## How to Customize the Submit Button?
+## How to Customize the Submit Button on Easy Form Builder?
 
 Are You interested in customizing the submit button in a nice way and fit with your site’s design or user interface? The submit button of your form can play an important role in submission rates.
 
