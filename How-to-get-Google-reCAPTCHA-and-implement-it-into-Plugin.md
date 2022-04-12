@@ -90,5 +90,6 @@ By clicking on view post you can find out your form
 <br><br>
 
 After clicking on the view post button, you may observe your form. Here’s a sample of creating forms with reCAPTCHA equipment on Easy Form builder. 
+
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/show-form-how-to-get-google-recaptcha.png)
 <br><br>
