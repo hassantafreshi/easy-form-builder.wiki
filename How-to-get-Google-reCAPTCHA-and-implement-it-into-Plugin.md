@@ -1,4 +1,4 @@
-## How to get Google reCAPTCHA and implement it into Plugin?
+## How to get Google reCAPTCHA and implement it into Easy Form Builder Plugin?
 
 Easy Form Builder is a powerful and beneficial form creator with this plugin you can easily create professional forms. You also don’t need coding skills, you just need to drag and drop your needs and easily create your multistep form.
 
