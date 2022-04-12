@@ -10,22 +10,33 @@ This documentation is the main source of documentation for user of Easy Form Bui
 
 The most recent documentation can be found here:
 
+[How to Activate confirmation code in Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Activate-Pro-version-easy-form-builder-plugin)
 
 [How to Create Your First Form with Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Create-a-form-on-Easy-Form-Builder)
 
+[Complete Guide of Form Entries and Mange Forms](https://github.com/hassantafreshi/easy-form-builder/wiki/Complete-Guide-to-Form-Entries-and-Responses)
+
 [How Do Not Show Progress Bar On A Form?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-Do-Not-Show-Progress-Bar-On-A-Form)
 
-[How to Activate confirmation code in Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Activate-Pro-version-easy-form-builder-plugin)
+[How To Change Step Names And Icons Of  Step Name Forms?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-To-Change-Step-Names-And-Icons-Of--Step-Name-Forms%3F)
+
+[How To Edit Thank You Message Of Forms On Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-To-Edit-Thank-You-Message-Of-Forms-On-Easy-Form-Builder)
+
+[How to get Google reCAPTCHA and implement it into Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-get-Google-reCAPTCHA-and-implement-it-into-Plugin)
 
 [How to Add Location Picker(geolocation) within your Form ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Add-Location-Picker(geolocation)-within-your-Form%3F)
 
 [How to Install and Use the Location Picker (geolocation) with Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Install-and-Use-the-Location-Picker-(geolocation)-with-Easy-Form-Builder)
 
+[How To Change Label Name And Inputs Of Easy Form Builder?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-To-Change-Label-Name-And-Inputs-Of-Easy-Form-Builder%3F)
+
 [How to Set Up Form Notification Emails in Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Set-Up-Form-Notification-Emails-in-Easy-Form-Builder)
 
 [How to Customize the Email Template in Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Customize-the-Email-Template-in-Easy-Form-Builder)
 
-[Complete Guide of Form Entries and Mange Forms](https://github.com/hassantafreshi/easy-form-builder/wiki/Complete-Guide-to-Form-Entries-and-Responses)
+[How to Create  a Private Form with Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Create--a-Private-Form-with-Easy-Form-Builder)
+
+(How to Customize the Submit Button ?)[https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Customize-the-Submit-Button]
 
 **Tutorial videos**
 
