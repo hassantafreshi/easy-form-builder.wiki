@@ -15,7 +15,7 @@ In this essay we will learn how to Create Your First Form in Easy Form Builder. 
 
 Creating A New Form 
 
-Before getting started, make sure you’ve installed and activated Easy Form Builder on your site.
+Before getting started, make sure you’ve installed and activated Easy Form Builder on your site and added [Google reCAPTCHA keys](https://github.com/hassantafreshi/easy-form-builder/wiki/How-To-Edit-Thank-You-Message-Of-Forms-On-Easy-Form-Builder)
 
 To begin, you’ll need to be logged into the WordPress admin area. then in the WordPress dashboard, click on Easy Form Builder  in the admin sidebar to go to the Forms Overview page.
 
