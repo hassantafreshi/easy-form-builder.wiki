@@ -28,7 +28,7 @@ In case of redesigning the inputs of your form you have to create form and selec
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/setting-of-inputs-how-to-change-label-inpus.png)
 <br><br>
 
-1 .Changing the label Text
+### Changing the label Text
 
 You can change this text easily and just erase and re-insert new text and press enter. Simply your text changes.
  
@@ -36,21 +36,21 @@ You can change this text easily and just erase and re-insert new text and press 
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/label-how-to-change-label-inpus.png)
  <br><br>
 
-2. Changing the Description Text
+### Changing the Description Text
 
 You can change Description text easily and just erase and re-insert new text and press enter. Simply your text changes.
 
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/description-label-how-to-change-label-inpus.png)
  <br><br>
 
-3. Required
+### Required
 
 When you select this option, it's required for your user to fill this input.
 
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/required-label-how-to-change-label-inpus.png)
 <br><br>
 
-4. Changing the Placeholder
+### Changing the Placeholder
  
 You can change Placeholder text easily and just erase and re-insert new text and press enter. Simply your text changes.
  
@@ -58,14 +58,14 @@ You can change Placeholder text easily and just erase and re-insert new text and
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/Paceholder-label-how-to-change-label-inpus.png)
  <br><br>
 
-5. Changing the Label size
+### Changing the Label size
 
 You can resize any label of your form, from Default, small, large, Xlarge to XXlarge.
 
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/label-size-how-to-change-label-inpus.png)
  <br><br>
 
-6. Changing the Label Color
+### Changing the Label Color
 
 You can change your Label color simply by clicking on the colored field and choosing your desired color.
  
@@ -73,7 +73,7 @@ You can change your Label color simply by clicking on the colored field and choo
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/label-color-how-to-change-label-inpus.png)
  <br><br>
 
-7. Changing the Description Color
+### Changing the Description Color
 
 You can change your Description color simply by clicking on the colored field and choosing your desired color.
  
@@ -81,7 +81,7 @@ You can change your Description color simply by clicking on the colored field an
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/description-color-how-to-change-label-inpus.png)
 <br><br>
 
-8. Changing the Field Color
+### Changing the Field Color
 
 You can change your Field Color simply by clicking on the colored field and choosing your desired color.
  
@@ -89,7 +89,7 @@ You can change your Field Color simply by clicking on the colored field and choo
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/field-color-how-to-change-label-inpus.png)
 <br><br>
 
-9. Changing the Border Color
+### Changing the Border Color
 
 You can change your Border Color simply by clicking on the colored field and choosing your desired color.
  
@@ -97,14 +97,14 @@ You can change your Border Color simply by clicking on the colored field and cho
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/border-color-how-to-change-label-inpus.png)
  <br><br>
 
-10. Label Position
+### Label Position
 
 You may change your label position into Up or Beside.
 
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/label-position-how-to-change-label-inpus.png)
  <br><br>
 
-11. label Align
+### Label Align
 
 You may Align your label for three options to the Left or Center or Right.
  
@@ -112,42 +112,42 @@ You may Align your label for three options to the Left or Center or Right.
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/label-align-how-to-change-label-inpus.png)
  <br><br>
 
-12. description Align
+### Description Align
 
 You may Align your description for three options to the Left or Center or Right.
  
 
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/description-align-how-to-change-label-inpus.png)
 <br><br>
-13. Width
+###  Width
 
-You can change your input size for 4 options from 33%, 50%, 80% to 100%.
+You can change your input width for 4 options from 33%, 50%, 80% to 100%.
 
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/width-how-to-change-label-inpus.png)
  <br><br>
 
-14. Height
+###  Height
 
 You can change your input size for 4 options from Default, large, xxlarge to xxxlarge.
 
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/height-how-to-change-label-inpus.png)
  <br><br>
 
-15. Corners
+###  Corners
 
 You can change your corner input for 2 shapes: Rounded and square.
 
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/corner-how-to-change-label-inpus.png)
  <br><br>
 
-16. Default value
+###  Default value
 
 You can change the value inside of the field by this option.
 
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/default-value-how-to-change-label-inpus.png)
 <br><br>
 
-17. CSS Classes
+###  CSS Classes
 
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/css-class-how-to-change-label-inpus.png)
  <br><br>
