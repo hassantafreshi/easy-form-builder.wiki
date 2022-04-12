@@ -61,7 +61,8 @@ You can change your field color simply by clicking on the colored field and choo
 
 In this section you have an option for the shape of your button field and the two options are rounded and rectangle.
 
-field-shape.png
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/field-shape.png)
+<br><br>
 
 In this essay I choose a rounded shape.
 
