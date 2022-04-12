@@ -47,7 +47,7 @@ By clicking on view post you can find out your form.
 
 ## Frequently Asked Questions
 
-![confirmation code form WordPress plugin](https://whitestudio.team/img/document/search-Confirmation-Code-Finder.png)
+![confirmation code form WordPress plugin](https://whitestudio.team/img/document/show-Confirmation-Code-Finder.png)
 <br><br>
 
 Scroll down the page and your form is ready to use for your clients.
