@@ -1,4 +1,8 @@
+<div dir="rtl">
 
+[داکیومنت به فارسی](https://github.com/hassantafreshi/document-farsi-easy-form-builder/wiki)
+
+</div>
 
 ![Easy Form Builder v2](https://i.pinimg.com/564x/85/28/4c/85284ce6fa218edca6252ef78944ecb4.jpg)
 
