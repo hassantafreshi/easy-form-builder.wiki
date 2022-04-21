@@ -8,7 +8,7 @@ In this essay we will learn how to Create File Upload Form in Easy Form Builder.
 * Displaying Forms on Your Site
 * Embedding Your Form on a WordPress Page
 * Embedding  Your  Form with the Block Editor
-*  
+
 ## Adding a New Form
 
 Before getting started, make sure you’ve installed and activated Easy Form Builder on your site.
