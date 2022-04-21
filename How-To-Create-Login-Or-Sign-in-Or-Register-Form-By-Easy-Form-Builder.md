@@ -1,18 +1,16 @@
-How To Create Login Or Sign-in Or Register Form By Easy Form Builder
+## How To Create Login Or Sign-in Or Register Form By Easy Form Builder
  
 Easy Form Builder is a powerful and beneficial form creator with this plugin you can easily create professional forms. You also don’t need coding skills, you just need to drag and drop your needs and easily create your multistep form.
 
 In this essay we will learn how to Create File Upload Form in Easy Form Builder. On the following steps you can easily publish your first form on your site.
-Adding a New Form
-Customizing Form Fields
-Accessing Field Options
-Editing Form Settings
-Displaying Forms on Your Site
-Embedding Your Form on a WordPress Page
-Embedding  Your  Form with the Block Editor
- 
-Adding a New Form
-Creating A New Form 
+* Create A Login Form
+* Displaying Forms on Your Site
+* Embedding Your Form on a WordPress Page
+* Embedding  Your  Form with the Block Editor
+  
+# Create A Login Form
+
+Creating A Login Form 
 
 Before getting started, make sure you’ve installed and activated Easy Form Builder on your site.
 To begin, you’ll need to be logged into the WordPress admin area. then in the WordPress dashboard, click on Easy Form Builder  in the admin sidebar to go to the Forms Overview page.
@@ -39,10 +37,10 @@ Your form was saved successfully.
 
 Copy short code to create your form.
 
-Displaying Forms on Your Site
+# Displaying Forms on Your Site
 There are several different ways to add your forms to your site. For this tutorial, we’ll focus on how to display forms on your site within a page or a widget.
  
-Embedding Your Form on a WordPress Page
+# Embedding Your Form on a WordPress Page
 There is a way to embed your forms on a WordPress page. You can add your form to a page manually with the block editor.
  
 Embedding Your Form with the Block Editor
