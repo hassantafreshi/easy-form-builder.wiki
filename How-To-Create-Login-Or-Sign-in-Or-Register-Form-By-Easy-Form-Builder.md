@@ -30,6 +30,7 @@ You are creating your form by the time.
 
 
 In this step, you should save your form.
+
 ![create form WordPress plugin](https://whitestudio.team/img/document/save-form-created-How-To-Create-Login-Or-Sign-in-Or-Register-Form-By-Easy-Form-Builder-en.png)
 
 Your form was saved successfully. 
