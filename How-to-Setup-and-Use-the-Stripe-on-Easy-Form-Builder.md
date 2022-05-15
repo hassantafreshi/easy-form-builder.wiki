@@ -24,7 +24,7 @@ Test payments are called “Test mode” and real payments are called “Live mo
 Find a short video below on how to obtain your test and live API keys: https://www.youtube.com/watch?v=UxpgwkiA5OM&ab_channel=KorinIverson
 If you need further assistance on how to configure and test your Stripe API keys, you can find more information in the Stripe Docs or the Stripe API Reference or Stripe API keys
 ### Add Stripe Keys to Easy Form Builder
-Once you have copied your Public Key and Secret key. You have to insert those keys in easy form builder in panel » setting » payment
+Once you have copied your Public Key and Secret key. You have to insert those keys in easy form builder in panel »setting »payment.
 
 
 ![confirmation code form WordPress plugin](https://whitestudio.team/img/document/set-up-stipe-setting-easy-form-builder.png)
