@@ -16,7 +16,7 @@ Also, Stripe requires your site to have SSL (HTTPS) enabled on the page where yo
 In order to get your Stripe API keys, first, you need to[ create your Stripe account](https://dashboard.stripe.com/register)
 Once you’re ready, you can find your Stripe API keys in your Stripe account’s dashboard. If you’re not the account’s owner and cannot see the Stripe API keys, you probably don’t have access to them. In this case, make sure to contact the account’s owner to obtain an administrator or developer role to gain access. Once you’ve proper access, follow these steps:
 Sign in to your Stripe account.
-In your Dashboard[Dashboard](https://dashboard.stripe.com/login?redirect=%2Fdevelopers), click “Developers”, then “API keys”.
+In your [Dashboard](https://dashboard.stripe.com/login?redirect=%2Fdevelopers), click “Developers”, then “API keys”.
 On the “API keys” page, you can find both your publishable and secret keys under “Standard keys”. However, to reveal your secret key, click the “Reveal live key” button.
 Test payments are called “Test mode” and real payments are called “Live mode” in your Stripe account. To switch between these two, click the “Viewing test data” toggle in the menu. Please note that each mode has different keys.
 
