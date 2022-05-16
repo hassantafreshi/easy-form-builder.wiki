@@ -6,11 +6,10 @@ With our Stripe payment Form, you can provide an easy way for users to submit on
 
 In this article, we’ll Learn how to set up Stripe payment with Easy Form Builder.
 
-* ## Get your Stripe API keys
-* ## Add Stripe Keys to Easy Form Builder
- 
->  Requirements: You will need a Pro license level to access the Stripe payment.
-Also, Stripe requires your site to have SSL (HTTPS) enabled on the page where you’re adding a live payment form, as this allows you to securely send credit card data to Stripe. 
+* Get your Stripe API keys
+* Add Stripe Keys to Easy Form Builder
+
+
  
 ### Get your Stripe API keys
 In order to get your Stripe API keys, first, you need to[ create your Stripe account](https://dashboard.stripe.com/register)
@@ -26,7 +25,12 @@ Test payments are called “Test mode” and real payments are called “Live mo
 
 Find a short video below on how to obtain your test and live API keys: https://www.youtube.com/watch?v=UxpgwkiA5OM&ab_channel=KorinIverson
 If you need further assistance on how to configure and test your Stripe API keys, you can find more information in the [Stripe Docs](https://stripe.com/docs/keys) or the [Stripe API Reference](https://stripe.com/docs/api) or [Stripe API keys](https://paymentsplugin.com/blog/stripe-api-keys)
+
 ### Add Stripe Keys to Easy Form Builder
+
+>  Requirements: You will need a (Pro license level)[] to access the Stripe payment.
+Also, Stripe requires your site to have SSL (HTTPS) enabled on the page where you’re adding a live payment form, as this allows you to securely send credit card data to Stripe. 
+
 Once you have copied your Public Key and Secret key. You have to insert those keys in easy form builder in panel » setting » payment.
 
 
