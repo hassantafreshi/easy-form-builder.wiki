@@ -97,7 +97,7 @@ We suggest  testing out your forms to submit an entry and follow the same steps 
 Easy Form builder does not store any sensitive payment data.
 In fact, our forms don’t even store sensitive credit card data on your site. Instead, the Stripe integration ensures that any sensitive information is communicated securely and directly to Stripe, without ever touching your server. This protects both you and your users from the potential risks associated.
 ### How do I view purchase details in Stripe?
-for access payment details in Stripe, open an individual entry for a payment form. In the response of forms, you’ll see a section titled Transaction ID. Here, you can see the Transaction ID of payment.
+for access payment details in Stripe, open an individual entry for a payment form. In the response of forms, you’ll see a section titled Payment ID. Here, you can see the Payment ID of payment.
 ### Will I be charged any fees for using Stripe in my forms?
 Easy Form builder  does not charge a fee for using Stripe in your forms. However, Stripe charges its own fees based on your usage. For more details Click here
  
