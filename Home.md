@@ -41,8 +41,11 @@ The most recent documentation can be found here:
 [How to Create  a Private Form with Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Create--a-Private-Form-with-Easy-Form-Builder)
 
 [How to Customize the Submit Button ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Customize-the-Submit-Button)
+
 [How to Setup and Use the Stripe on Easy Form Builder](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Setup-and-Use-the-Stripe-on-Easy-Form-Builder)
+
 [How to Create a Payment Form in Easy Form Builder](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Create-a-Payment-Form-in-Easy-Form-Builder)
+
 
 **Tutorial videos**
 
