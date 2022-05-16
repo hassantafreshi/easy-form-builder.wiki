@@ -1,5 +1,9 @@
  Do you like to allow your users to make payments directly through your WordPress forms?  Easy Form Builder makes it easy to accept payments on your website through Stripe.
 
+
+> **Before creating payment form you should add stripe keys in Easy Form builder you can read the ["How to Setup and Use the Stripe on Easy Form Builder" ](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Setup-and-Use-the-Stripe-on-Easy-Form-Builder)tutorial for guide.**
+
+
 In this tutorial, we’ll learn how to create a payment form using Easy Form Builder.
 ## Creating a Payment Form
  
@@ -107,3 +111,5 @@ Now You Can set up one-time payments for your forms in Easy Form builder.
  
  
 
+
+***
