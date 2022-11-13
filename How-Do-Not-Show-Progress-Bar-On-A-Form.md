@@ -1,5 +1,11 @@
 ## How Do Not Show Progress Bar On A Form?
 
+<br><br><br>
+
+### Please Read update article of [How Do Not Show Progress Bar On A Form?](https://whitestudio.team/document/how-do-not-show-progress-bar-on-a-form/) on Whitestudio.team website.
+
+<br><br><br>
+
 Easy Form Builder is a powerful and beneficial form creator with this plugin you can easily create professional forms. You also don’t need coding skills, you just need to drag and drop your needs and easily create your multistep form.
 
 In this step, when creating the form, select form setting to get access for Progress Bar
