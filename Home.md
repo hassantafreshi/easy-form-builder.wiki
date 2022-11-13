@@ -1,6 +1,8 @@
+[Easy Form Builder documents](https://whitestudio.team/documents/)
+
 <div dir="rtl">
 
-[داکیومنت به فارسی](https://github.com/hassantafreshi/document-farsi-easy-form-builder/wiki)
+[مستندات فرم ساز آسان](https://easyformbuilder.ir/documents/)
 
 </div>
 
@@ -14,37 +16,37 @@ This documentation is the main source of documentation for user of Easy Form Bui
 
 The most recent documentation can be found here:
 
-[How to Activate confirmation code in Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Activate-Pro-version-easy-form-builder-plugin)
+[How to Activate confirmation code in Easy Form Builder ?](https://whitestudio.team/document/how-to-activate-confirmation-code-in-easy-form-builder/)
 
-[How to Create Your First Form with Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Create-a-form-on-Easy-Form-Builder)
+[How to Create Your First Form with Easy Form Builder ?](https://whitestudio.team/document/how-to-create-your-first-form-with-easy-form-builder/)
 
-[Complete Guide of Form Entries and Mange Forms](https://github.com/hassantafreshi/easy-form-builder/wiki/Complete-Guide-to-Form-Entries-and-Responses)
+[Complete Guide of Form Entries and Mange Forms](https://whitestudio.team/document/complete-guide-of-form-entries-and-mange-forms/)
 
-[How Do Not Show Progress Bar On A Form?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-Do-Not-Show-Progress-Bar-On-A-Form)
+[How Do Not Show Progress Bar On A Form?](https://whitestudio.team/document/how-do-not-show-progress-bar-on-a-form/)
 
-[How To Change Step Names And Icons Of  Step Name Forms?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-To-Change-Step-Names-And-Icons-Of--Step-Name-Forms%3F)
+[How To Change Step Names And Icons Of  Step Name Forms?](https://whitestudio.team/document/how-to-change-step-names-and-icons-of-step-name-forms/)
 
-[How To Edit Thank You Message Of Forms On Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-To-Edit-Thank-You-Message-Of-Forms-On-Easy-Form-Builder)
+[How To Edit Thank You Message Of Forms On Easy Form Builder ?](https://whitestudio.team/document/how-to-edit-thank-you-message-of-forms-on-easy-form-builder/)
 
-[How to get Google reCAPTCHA and implement it into Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-get-Google-reCAPTCHA-and-implement-it-into-Plugin)
+[How to get Google reCAPTCHA and implement it into Easy Form Builder ?](https://whitestudio.team/document/how-to-get-google-recaptcha-and-implement-it-into-easy-form-builder/)
 
-[How to Add Location Picker(geolocation) within your Form ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Add-Location-Picker(geolocation)-within-your-Form%3F)
+[How to Add Location Picker(geolocation) within your Form ?](https://whitestudio.team/document/how-to-add-location-pickergeolocation-within-your-form/)
 
-[How to Install and Use the Location Picker (geolocation) with Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Install-and-Use-the-Location-Picker-(geolocation)-with-Easy-Form-Builder)
+[How to Install and Use the Location Picker (geolocation) with Easy Form Builder ?](https://whitestudio.team/document/how-to-install-and-use-the-location-picker-geolocation-with-easy-form-builder/)
 
-[How To Change Label Name And Inputs Of Easy Form Builder?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-To-Change-Label-Name-And-Inputs-Of-Easy-Form-Builder%3F)
+[How To Change Label Name And Inputs Of Easy Form Builder?](https://whitestudio.team/document/how-to-change-label-name-and-inputs-of-easy-form-builder/)
 
-[How to Set Up Form Notification Emails in Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Set-Up-Form-Notification-Emails-in-Easy-Form-Builder)
+[How to Set Up Form Notification Emails in Easy Form Builder ?](https://whitestudio.team/document/how-to-set-up-form-notification-emails-in-easy-form-builder/)
 
-[How to Customize the Email Template in Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Customize-the-Email-Template-in-Easy-Form-Builder)
+[How to Customize the Email Template in Easy Form Builder ?](https://whitestudio.team/document/how-to-customize-the-email-template-in-easy-form-builder/)
 
-[How to Create  a Private Form with Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Create--a-Private-Form-with-Easy-Form-Builder)
+[How to Create  a Private Form with Easy Form Builder ?](https://whitestudio.team/document/how-to-create-a-private-form-with-easy-form-builder-2/)
 
-[How to Customize the Submit Button ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Customize-the-Submit-Button)
+[How to Customize the Submit Button ?](https://whitestudio.team/document/how-to-customize-the-submit-button/)
 
-[How to Setup and Use the Stripe on Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Setup-and-Use-the-Stripe-on-Easy-Form-Builder)
+[How to Setup and Use the Stripe on Easy Form Builder ?](https://whitestudio.team/document/how-to-setup-and-use-the-stripe-on-easy-form-builder/)
 
-[How to Create a Payment Form in Easy Form Builder ?](https://github.com/hassantafreshi/easy-form-builder/wiki/How-to-Create-a-Payment-Form-in-Easy-Form-Builder)
+[How to Create a Payment Form in Easy Form Builder ?](https://whitestudio.team/document/how-to-create-a-payment-form-in-easy-form-builder/)
 
 
 **Tutorial videos**
@@ -119,7 +121,7 @@ The most recent documentation can be found here:
 * Export of subscribers list
 * Instant reply functionality
 * Pie chart surveys
-* reCAPTCHA
+* Google reCAPTCHA
 * Visual Form Layout
 * Sample File Upload
 * Drag and drop upload file
@@ -137,6 +139,7 @@ The most recent documentation can be found here:
 * Link Field
 * Stripe Payment
 * Payment Fields
+* Offline forms
 
 
 
