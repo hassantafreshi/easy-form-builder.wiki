@@ -1,6 +1,12 @@
 # Complete Guide to Mange Form Entries and Responses
 
 
+<br><br><br>
+
+### Please Read update article of [Complete Guide of Form Entries and Mange Forms](https://whitestudio.team/document/complete-guide-of-form-entries-and-mange-forms/) on Whitestudio.team website.
+
+<br><br><br>
+
 With Easy Form Builder you can easily handle user-submitted information like entry and response of filed forms .
 
 In this guide you will find answer of your questions :
