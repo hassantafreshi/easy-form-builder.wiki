@@ -1,3 +1,5 @@
+[Version History with Technical Changes](https://github.com/hassantafreshi/easy-form-builder/wiki/Version-History-with-Technical-Changes)
+
 [Easy Form Builder documents](https://whitestudio.team/documents/)
 
 <div dir="rtl">
