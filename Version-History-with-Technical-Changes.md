@@ -12,30 +12,31 @@
 * **Fixed added last column to CSV file**:  (list_form.js) Addressed the functionality to append the last column to the CSV file, ensuring that it is included in the downloaded CSV file.
 
 * **Improved Form Preview in Easy Form Builder Panel**
+
 ***Technical Details:***
 
-* Refactored JavaScript Files: *
+* Refactored JavaScript Files: 
 Moved handle_change_event_efb to new.js for better organization.
 
-* Created new.js for common reusable functions.* 
+* Created new.js for common reusable functions. 
 Moved sendBack_emsFormBuilder_pub to new.js for improved modularity.
 
-* Enhanced Preview Validation:*
+* Enhanced Preview Validation: 
 Added handle_change_event_efb to admin/core.js for consistent validation in both the builder and preview.
 Implemented offset_view_efb in admin/core.js and public/core.js for code optimization.
 
-*Variable Renaming:*
+* Variables Renaming: 
 Replaced ajax_object_efm to efb_var across admin/core.js and new.js for clarity.
 
-*Function Consolidation:*
+* Functions Consolidation: 
 Moved sendBack_emsFormBuilder_pub from list_form.js to new.js for unified functionality.
 
-*Function Updates:*
+* Functions Updates: 
 Improved valid_email_emsFormBuilder in admin/core.js for enhanced email validation.
 Enhanced valid_file_emsFormBuilder in admin/core.js and public/core.js for refined file validation.
 Added new parameters to valid_file_emsFormBuilder in public/core.js for expanded capabilities.
 
-*Additional Updates:*
+* Additional Updates: 
 Updated create_dadfile_efb and viewfileEfb for specific improvements
 
 
