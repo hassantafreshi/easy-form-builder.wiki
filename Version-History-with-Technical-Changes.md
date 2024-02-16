@@ -16,28 +16,42 @@
 ***Technical Details:***
 
 * Refactored JavaScript Files: 
+
 Moved handle_change_event_efb to new.js for better organization.
 
+Replaced all instances of sendBack_emsFormBuilder_pub.findIndex(x => x.id_ === id_) with the new function get_row_sendback_by_id_efb(id)
+
 * Created new.js for common reusable functions. 
+
 Moved sendBack_emsFormBuilder_pub to new.js for improved modularity.
 
 * Enhanced Preview Validation: 
+
 Added handle_change_event_efb to admin/core.js for consistent validation in both the builder and preview.
+
 Implemented offset_view_efb in admin/core.js and public/core.js for code optimization.
 
 * Variables Renaming: 
+
 Replaced ajax_object_efm to efb_var across admin/core.js and new.js for clarity.
 
 * Functions Consolidation: 
+
 Moved sendBack_emsFormBuilder_pub from list_form.js to new.js for unified functionality.
 
 * Functions Updates: 
+
 Improved valid_email_emsFormBuilder in admin/core.js for enhanced email validation.
+
 Enhanced valid_file_emsFormBuilder in admin/core.js and public/core.js for refined file validation.
+
 Added new parameters to valid_file_emsFormBuilder in public/core.js for expanded capabilities.
 
 * Additional Updates: 
+
 Updated create_dadfile_efb and viewfileEfb for specific improvements
+
+Updated all occurrences of sendBack_emsFormBuilder_pub.findIndex(x => ) to ensure that x is not null and that it has the required property."
 
 
 
