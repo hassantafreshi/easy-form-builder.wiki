@@ -1,7 +1,7 @@
 # Easy Form Builder Technical Change Log
 
 ## v3.7.11
-* **Updated row statement on function.php**: `isset($_SERVER['HTTP_USER_AGENT']) ? strtolower($_SERVER['HTTP_USER_AGENT']) : null;`
+* **Updated the row statement on function.php**: `isset($_SERVER['HTTP_USER_AGENT']) ? strtolower($_SERVER['HTTP_USER_AGENT']) : null;`
 
  Pervious version get syntax error because when bot visit page set null to strtolower and get error.
 
