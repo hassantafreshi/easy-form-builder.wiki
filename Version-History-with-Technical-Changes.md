@@ -1,7 +1,9 @@
 # Easy Form Builder Technical Change Log
 
 ## v3.7.11
-* **Updated row statement on function.php**: (isset($_SERVER['HTTP_USER_AGENT']) ? strtolower($_SERVER['HTTP_USER_AGENT']) : null;) pervious version get syntax error because when bot visit page set null to strtolower and get error.
+* **Updated row statement on function.php**: `isset($_SERVER['HTTP_USER_AGENT']) ? strtolower($_SERVER['HTTP_USER_AGENT']) : null;`
+
+ Pervious version get syntax error because when bot visit page set null to strtolower and get error.
 
 ## v3.7.10
 * **Updated enqueue_jquery function**: (class-Emsf-public.php) Upgraded to the latest jQuery version for better performance and security.
@@ -22,7 +24,7 @@
 
 Moved handle_change_event_efb to new.js for better organization.
 
-Replaced all instances of sendBack_emsFormBuilder_pub.findIndex(x => x.id_ === id_) with the new function get_row_sendback_by_id_efb(id)
+Replaced all instances of `sendBack_emsFormBuilder_pub.findIndex(x => x.id_ === id_)` with the new function get_row_sendback_by_id_efb(id)
 
 * Created new.js for common reusable functions. 
 
