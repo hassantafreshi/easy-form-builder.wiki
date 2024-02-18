@@ -54,6 +54,10 @@ Updated create_dadfile_efb and viewfileEfb for specific improvements
 Updated all occurrences of sendBack_emsFormBuilder_pub.findIndex(x => ) to ensure that x is not null and that it has the required property."
 
 
+## v3.7.10
+* **Updated row statement on function.php**: (isset($_SERVER['HTTP_USER_AGENT']) ? strtolower($_SERVER['HTTP_USER_AGENT']) : null;) pervious version get syntax error because when bot visit page set null to strtolower and get error.
+
+
 
 
 
