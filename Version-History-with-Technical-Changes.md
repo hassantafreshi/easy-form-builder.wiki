@@ -7,7 +7,7 @@
 
 In the earlier version, users encountered a 403 error when trying to submit a form for the second time. This problem occurred because of a conflict with the LiteSpeed Cache plugin.
 
-## v3.7.14
+## v3.7.13
 
 * Fixed problems concerning the sending of email notifications for forms, specifically those linked to the HTML version of server support.
 
