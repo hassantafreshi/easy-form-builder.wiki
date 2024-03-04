@@ -3,6 +3,10 @@
 ## v3.7.13
 *  Updated the cache cleanup function (cache_cleaner_Efb) in the class-Emsf-public.php file to resolve an issue related to the LiteSpeed Cache plugin.
 
+( `do_action( 'litespeed_purge_post', $page_id );` )
+
+In the earlier version, users encountered a 403 error when trying to submit a form for the second time. This problem occurred because of a conflict with the LiteSpeed Cache plugin.
+
 ## v3.7.12
 ## v3.7.11
 * **Updated the row statement on function.php**: `isset($_SERVER['HTTP_USER_AGENT']) ? strtolower($_SERVER['HTTP_USER_AGENT']) : null;`
