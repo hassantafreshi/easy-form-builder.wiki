@@ -1,11 +1,15 @@
 # Easy Form Builder Technical Change Log
 
-## v3.7.13
+## v3.7.14
 *  Updated the cache cleanup function (cache_cleaner_Efb) in the class-Emsf-public.php file to resolve an issue related to the LiteSpeed Cache plugin.
 
 ( `do_action( 'litespeed_purge_post', $page_id );` )
 
 In the earlier version, users encountered a 403 error when trying to submit a form for the second time. This problem occurred because of a conflict with the LiteSpeed Cache plugin.
+
+## v3.7.14
+
+* Fixed problems concerning the sending of email notifications for forms, specifically those linked to the HTML version of server support.
 
 ## v3.7.12
 ## v3.7.11
