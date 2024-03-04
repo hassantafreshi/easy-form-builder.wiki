@@ -1,7 +1,7 @@
 # Easy Form Builder Technical Change Log
 
 ## v3.7.13
-* I've refined the cache cleanup function (cache_cleaner_Efb) in the class-Emsf-public.php file to resolve an issue related to the LiteSpeed Cache plugin.
+*  Updated the cache cleanup function (cache_cleaner_Efb) in the class-Emsf-public.php file to resolve an issue related to the LiteSpeed Cache plugin.
 
 ## v3.7.12
 ## v3.7.11
