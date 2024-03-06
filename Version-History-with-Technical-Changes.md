@@ -1,5 +1,63 @@
 # Easy Form Builder Technical Change Log
 
+## v3.7.15
+**Date:** 2023-11-15
+Code Log for Version 3.7.15:
+
+1. **Function.php Changes:**
+   - Added new phrases:
+     ```php
+     "prcfld" => $state && isset($ac->text->prcfld) ? $ac->text->prcfld : __('Price field','easy-form-builder'),
+     "ttlprc" => $state && isset($ac->text->ttlprc) ? $ac->text->ttlprc : __('Total price','easy-form-builder'),
+     "total" => $state && isset($ac->text->total) ? $ac->text->total : __('Total','easy-form-builder'),
+     "mlsbjt" => $state && isset($ac->text->mlsbjt) ? $ac->text->mlsbjt : __('Email Subject','easy-form-builder'),
+     ```
+
+2. **JS Files Updates:**
+   - Updated `new.js`:
+     - Added new fields 'Price field' and 'Total price' to `addNewElement` function.
+     - Added new fields 'Price field' and 'Total price' to `addStyleColorBodyEfb` function.
+     - Updated `fun_offline_Efb`.
+   - Updated `val.js`:
+     - Added new fields 'Price field' and 'Total price' to `fields_efb` variable.
+
+3. **Public.php Changes:**
+   - Updated `send_email_Emsfb_` function:
+     - Added 'sun' as parameters for all kinds of forms.
+     - Updated `pay_stripe_sub_Emsfb_api` for accepting 'from' value of the payment field.
+     - Updated `fun_total_pay_efb` to disable the price field after payment completion.
+     - Updated `send_email_Emsfb_` with new parameters for email subject if added by users during form building.
+     - Improved UI of the input email for password recovery in the login form.
+     - Moved `fun_emsFormBuilder_show_messages` to `new.js` and changed parameters to `fun_emsFormBuilder_show_messages(content, by, userIp, track, date)`.
+     - Added validation case for 'prcfld'.
+     - Fixed duplicated rows of the table matrix.
+     - Updated `send_email_Emsfb_` function.
+     - Improved register new user email content.
+     - Removed deprecated functions (`fun_send_mail_emsFormBuilder`, `mail_send_form_api`, `fun_send_email_noti_efb`, `send_email_Emsfb`).
+     - Removed unused code related to the pay.js file.
+     - Added validation case of 'prcfld' in public.php after the form is filled.
+     - Removed unnecessary IP-related function (`mail_send_form_api`).
+     - Removed old mode of function `send_email_Emsfb`.
+     - Removed unused function `fun_send_email_noti_efb`.
+   - Added function `delete_old_rows_emsfb_stts_` for removing rows older than 40 days from the table.
+
+4. **Other Changes:**
+   - Fixed SMS notification problem on payment forms in `public.php`.
+   - Removed `pay.js` file and moved its content to `new.js`.
+   - Improved accessibility support (ADA) for basic input fields.
+   - Changed the structure of the form and moved the `<form>` tag position when the form is published.
+   - Replaced class `efb-rounded` with `rounded-4` in various files.
+   - Added aria-required, aria-label, and aria-describedby attributes to input fields for ADA support.
+   - Added autocomplete to basic input fields for ADA support.
+   - Added roles to the button of the form and labels of inputs for ADA support.
+   - Added a form type selector to the settings of forms.
+   - Added form type selector phrases to `function.php`.
+   - Updated JS files (`admin.js`, `forms.js`, `admin/core.js`, and `val.js`) with the new class `rounded-4`.
+   - Added formTypeEl case to save in `valj_efb[0].type` in `admin.js`.
+   - Added `formTypeEls` function to build the form type selector on `val.js`.
+   - Called `formTypeEls` to list of functions in the advanced attribute of the form setting for presenting the form type selector in the form setting menu.
+
+
 ## v3.7.14
 *  Updated the cache cleanup function (cache_cleaner_Efb) in the class-Emsf-public.php file to resolve an issue related to the LiteSpeed Cache plugin.
 
