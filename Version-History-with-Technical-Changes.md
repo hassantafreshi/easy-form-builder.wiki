@@ -11,6 +11,9 @@ Code Log for Version 3.7.15:
      "ttlprc" => $state && isset($ac->text->ttlprc) ? $ac->text->ttlprc : __('Total price','easy-form-builder'),
      "total" => $state && isset($ac->text->total) ? $ac->text->total : __('Total','easy-form-builder'),
      "mlsbjt" => $state && isset($ac->text->mlsbjt) ? $ac->text->mlsbjt : __('Email Subject','easy-form-builder'),
+     "fernvtf" => $state  &&  isset($ac->text->fernvtf) ? $ac->text->fernvtf : __('The entered data does not match the form type. If you are an admin, 
+      please review the form type.','easy-form-builder'),
+     "fetf" => $state  &&  isset($ac->text->fetf) ? $ac->text->fetf : __('Error: Please ensure there is only one form per webpage','easy-form-builder'),
      ```
 
 2. **JS Files Updates:**
@@ -33,6 +36,7 @@ Code Log for Version 3.7.15:
      - Fixed duplicated rows of the table matrix.
      - Updated `send_email_Emsfb_` function.
      - Improved register new user email content.
+     - Added new error message for validation forms after submitting data `$this->lanText["fernvtf"]`.
      - Removed deprecated functions (`fun_send_mail_emsFormBuilder`, `mail_send_form_api`, `fun_send_email_noti_efb`, `send_email_Emsfb`).
      - Removed unused code related to the pay.js file.
      - Added validation case of 'prcfld' in public.php after the form is filled.
