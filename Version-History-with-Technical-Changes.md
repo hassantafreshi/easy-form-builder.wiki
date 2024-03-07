@@ -1,7 +1,7 @@
 # Easy Form Builder Technical Change Log
 
 ## v3.7.15
-**Date:** 2023-11-15
+
 Code Log for Version 3.7.15:
 
 1. **Function.php Changes:**
@@ -23,6 +23,8 @@ Code Log for Version 3.7.15:
      - Updated `fun_offline_Efb`.
    - Updated `val.js`:
      - Added new fields 'Price field' and 'Total price' to `fields_efb` variable.
+   - Updated `public/core.js`:
+     - A new code has been added to display a message (`ajax_object_efm.text.fetf`) to the user if there are two forms on the page. 
 
 3. **Public.php Changes:**
    - Updated `send_email_Emsfb_` function:
