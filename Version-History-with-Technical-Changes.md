@@ -1,6 +1,25 @@
 # Easy Form Builder Technical Change Log
 
-## v3.7.15
+## v3.7.19
+- Fixed UI of navigation buttons in the form builder.
+- Added customized format type for sample input files.
+
+
+## v3.7.17 , v3.7.18
+- Added a close button to the modal settings.
+- Added message for verification activation in the Pro version.
+- Updated install.php for code readability.
+- Fixed typos in public.php, functions.php, and readme.txt files.
+- Fixed UI response box in public.php file.
+- Fixed label variable bug in new.js file.
+- Removed unnecessary placeholders in new.js file.
+- Removed autocomplete from unnecessary tags in new.js file.
+- Removed type="button" from <a> tags of submit buttons with IDs btn_send_efb, prev_efb, and next_efb based on W3C standards.
+- Cleaned up code.
+- Fixed link states and cites bug.
+- Improved UI of Form Builder.
+
+## v3.7.15 , v3.7.16
 
 Code Log for Version 3.7.15:
 
