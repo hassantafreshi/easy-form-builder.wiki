@@ -1,5 +1,10 @@
 # Easy Form Builder Technical Change Log
 
+# v3.7.20
+- Improved forms preview
+- Fixed mobile signature issue: Removed scroll event during signature 
+- Fixed form builder UI bug with captcha activation.
+
 ## v3.7.19
 - Fixed UI of navigation buttons in the form builder.
 - Added customized format type for sample input files.
