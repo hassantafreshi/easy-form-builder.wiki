@@ -1,5 +1,16 @@
 # Easy Form Builder Technical Change Log
 
+# v3.7.21
+* Change the name of all JS and CSS files to prevent conflicts.
+* CAPTCHA Issue Present Resolved on Edit Form on Easy Form Builder Panel page
+* Admins Can Now Add Responses Without Logging In
+* "Select All" Checkbox Added for Messages Section on Easy Form Builder Panel 
+* Delete Button Added to Message Section on Easy Form Builder Panel 
+* "Read" Button Added to Message Section on Easy Form Builder Panel 
+* Resolved issues with changing phone number in settings.
+* Fixed issues of UI Easy Form Builder
+
+
 # v3.7.20
 - Improved forms preview
 - Fixed mobile signature issue: Removed scroll event during signature 
