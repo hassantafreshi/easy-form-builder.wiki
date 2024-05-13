@@ -1,6 +1,6 @@
 # Easy Form Builder Technical Change Log
 
-# v3.7.22 ~ # v3.7.25
+# v3.7.22 ~ v3.7.25
 * Fixed issues of response box
 
 
