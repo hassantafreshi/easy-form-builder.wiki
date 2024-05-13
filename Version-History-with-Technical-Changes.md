@@ -1,5 +1,9 @@
 # Easy Form Builder Technical Change Log
 
+# v3.7.22 ~ # v3.7.25
+* Fixed issues of response box
+
+
 # v3.7.21
 * Change the name of all JS and CSS files to prevent conflicts.
 * CAPTCHA Issue Present Resolved on Edit Form on Easy Form Builder Panel page
