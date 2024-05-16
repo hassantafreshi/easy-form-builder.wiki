@@ -1,9 +1,11 @@
 # Easy Form Builder Technical Change Log
 
-# v3.7.26 (17 may 2024)
+# v3.7.26 
 * Fixed issues of response box
 * Added new feature: ‘terms input field’ to form builder
 * Fixed issues of preview forms
+
+Date:17 may 2024
 
 # v3.7.22 ~ v3.7.25
 * Fixed issues of response box
