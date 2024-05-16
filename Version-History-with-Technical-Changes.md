@@ -5,7 +5,7 @@
 * Added new feature: ‘terms input field’ to form builder
 * Fixed issues of preview forms
 
-Date:17 may 2024
+Date:16 may 2024
 
 # v3.7.22 ~ v3.7.25
 * Fixed issues of response box
