@@ -4,6 +4,8 @@
 
 * Change the default response state by the admin to require admin login.
 
+Date:31 may 2024
+
 # v3.7.27 ~  v3.7.29
 
 * Fixed issues of Sending email notification 
