@@ -1,9 +1,21 @@
 # Easy Form Builder Technical Change Log
 
+# v3.7.30
+
+* Change the default response state by the admin to require admin login.
+
+# v3.7.27 ~  v3.7.29
+
+* Fixed issues of Sending email notification 
+*
+
+
 # v3.7.26 
 * Fixed issues of response box
 * Added new feature: ‘terms input field’ to form builder
 * Fixed issues of preview forms
+* Added new feature: 'Admin can response messages without login"
+
 
 Date:16 may 2024
 
