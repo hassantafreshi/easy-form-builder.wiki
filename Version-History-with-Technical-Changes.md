@@ -3,7 +3,7 @@
 # v3.7.30
 
 * Change the default response state by the admin to require admin login.
-* replace function __() to esc_html__()
+* replace function _ _() to esc_html_ _()
 
 Date:31 may 2024
 
