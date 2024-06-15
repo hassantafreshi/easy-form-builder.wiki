@@ -4,9 +4,13 @@
 
 * Fixed issue of the response box
 
+Date : 15  June 2024
+
 # v3.7.31
 
 * Fixed issues of Sending email notification
+
+Date : 8 June 2024
 
 # v3.7.30
 
