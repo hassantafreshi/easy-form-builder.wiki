@@ -1,5 +1,13 @@
 # Easy Form Builder Technical Change Log
 
+# v3.7.32
+
+* Fixed issue of the response box
+
+# v3.7.31
+
+* Fixed issues of Sending email notification
+
 # v3.7.30
 
 * Change the default response state by the admin to require admin login.
